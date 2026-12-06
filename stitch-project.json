@@ -1,0 +1,135 @@
+{
+  "projectId": "17680406935896360304",
+  "projectResource": "projects/17680406935896360304",
+  "title": "Vibe Labs AI Homepage Redesign",
+  "screens": [
+    {
+      "nodeId": "node_18400052594554471216",
+      "file": "screens/index.html",
+      "title": "Vibe Labs AI \u2014 Corporate Homepage",
+      "bytes": 65086,
+      "hrefs": [
+        "#",
+        "#about",
+        "#contact",
+        "#products",
+        "#services",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_12003943314209627813",
+      "file": "screens/kalcnote-ai-pro.html",
+      "title": "KalcNote: AI Pro \u2014 Product Detail",
+      "bytes": 30184,
+      "hrefs": [
+        "#overview",
+        "#specifications",
+        "../contact-project-enquiry/ContactProjectEnquiry.html",
+        "../software-engineering-services/SoftwareEngineeringServices.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_14494940643942302522",
+      "file": "screens/services.html",
+      "title": "Vibe Labs AI \u2014 Software Engineering Services",
+      "bytes": 27384,
+      "hrefs": [
+        "#services-hero",
+        "../contact-project-enquiry/ContactProjectEnquiry.html",
+        "../kalcnote-product-detail/KalcNoteProductDetail.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_6958956971525063989",
+      "file": "screens/contact.html",
+      "title": "Vibe Labs AI \u2014 Contact & Project Enquiry",
+      "bytes": 26779,
+      "hrefs": [
+        "#enquiry",
+        "#enquiry-form",
+        "../kalcnote-product-detail/KalcNoteProductDetail.html",
+        "../software-engineering-services/SoftwareEngineeringServices.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_6396643488131460417",
+      "file": "screens/vibes-erp.html",
+      "title": "Vibes ERP \u2014 Product Detail",
+      "bytes": 29167,
+      "hrefs": [
+        "#architecture",
+        "#overview",
+        "../about-engineering-approach/AboutEngineeringApproach.html",
+        "../contact-project-enquiry/ContactProjectEnquiry.html",
+        "../kalcnote-product-detail/KalcNoteProductDetail.html",
+        "../software-engineering-services/SoftwareEngineeringServices.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "../vibes-real-estate-erp-product-detail/VibesRealEstateErpProductDetail.html",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_1505143649738056045",
+      "file": "screens/vibes-real-estate-erp.html",
+      "title": "Vibes Real Estate ERP \u2014 Product Detail",
+      "bytes": 28917,
+      "hrefs": [
+        "#modules",
+        "#overview",
+        "../about-engineering-approach/AboutEngineeringApproach.html",
+        "../contact-project-enquiry/ContactProjectEnquiry.html",
+        "../kalcnote-product-detail/KalcNoteProductDetail.html",
+        "../software-engineering-services/SoftwareEngineeringServices.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "../vibes-erp-product-detail/VibesErpProductDetail.html",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    },
+    {
+      "nodeId": "node_1031801192600706483",
+      "file": "screens/about.html",
+      "title": "Vibe Labs AI \u2014 About & Engineering Approach",
+      "bytes": 24217,
+      "hrefs": [
+        "#about-hero",
+        "../contact-project-enquiry/ContactProjectEnquiry.html",
+        "../kalcnote-product-detail/KalcNoteProductDetail.html",
+        "../software-engineering-services/SoftwareEngineeringServices.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html",
+        "../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products",
+        "../vibes-erp-product-detail/VibesErpProductDetail.html",
+        "../vibes-real-estate-erp-product-detail/VibesRealEstateErpProductDetail.html",
+        "https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block",
+        "mailto:contact@vibelabs.ai"
+      ]
+    }
+  ]
+}

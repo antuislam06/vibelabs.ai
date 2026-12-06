@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vibe Labs AI builds intelligent mobile apps, offline-first ERPs (Vibes ERP, Vibes Real Estate ERP), and AI-native web platforms. From intent to production. Softly powerful.">
+  <title>Vibes Real Estate ERP — Vibe Labs AI</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="stylesheet" href="./src/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Red+Hat+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-navy border-b border-navy-border">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <a href="./index.html" class="flex items-center gap-2.5 sm:gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent rounded py-1">
+          <img src="./images/vibe-labs-ai-mark-light.png" alt="" aria-hidden="true" width="209" height="151" class="h-7 sm:h-8 w-auto object-contain shrink-0">
+          <div class="flex flex-col items-start">
+            <img src="./images/vibe-labs-ai-wordmark-light.png" alt="Vibe Labs AI" width="547" height="77" class="h-3.5 sm:h-4 w-auto object-contain">
+            <span class="font-mono text-[7px] sm:text-[9px] tracking-[0.06em] sm:tracking-[0.14em] uppercase text-on-navy-muted leading-none mt-1 whitespace-nowrap">FROM INTENT TO PRODUCTION • SOFTLY POWERFUL</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="#overview" aria-current="page" class="font-label text-label-lg text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="./services.html" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="./about.html" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="./contact.html" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="./contact.html" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary-container text-on-navy font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+            <span data-design-text-token="label-lg">Start a Project</span>
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-navy-elevated text-on-navy border border-navy-border hover:border-cyan-accent/50 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-navy-elevated border-t border-navy-border px-6 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="#overview" class="py-2 font-label text-label-lg text-on-navy">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="./services.html" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="./about.html" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="./contact.html" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Product Hero -->
+      <section id="overview" class="bg-navy text-on-navy tech-grid-bg border-b border-navy-border">
+        <div class="max-w-7xl mx-auto px-6 py-14 md:py-20 flex flex-col gap-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="./index.html#products" class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-sm">ALL PRODUCTS</span>
+            </a>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">/</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent">VIBES REAL ESTATE ERP</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm whitespace-nowrap">
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">In Development</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">OFFLINE ANDROID · REAL ESTATE</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-navy text-balance">Vibes Real Estate ERP</h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-navy-muted text-pretty max-w-xl">
+                An offline-capable Android ERP in active development for property portfolios, unit status tracking, lease administration, and field-ready operational records.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="./contact.html?topic=Vibes+Real+Estate+ERP+(In+Development)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary-container text-on-navy font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+                  <span data-design-text-token="label-lg">Request Roadmap Updates</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#modules" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-navy-elevated text-on-navy border border-navy-border font-label text-label-lg hover:border-cyan-accent/60 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+                  <span data-design-text-token="label-lg">Explore Modules</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Vibes Real Estate ERP Android UI Preview -->
+            <div class="lg:col-span-6">
+              <div class="rounded-lg bg-navy-elevated border border-navy-border p-5 md:p-6 shadow-xl flex flex-col gap-4">
+                <div class="h-1 w-full rounded-full subtle-accent-bar"></div>
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-navy-border pb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy">PROPERTY OPERATIONS CONSOLE</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent">OFFLINE-FIRST</span>
+                </div>
+
+                <div class="rounded-md bg-light-surface text-light-on-surface border border-navy-border p-4 md:p-5 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">domain</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Portfolio Units</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-secondary-container px-2.5 py-0.5 rounded-full">Local DB</span>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2.5 flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Unit A-04 · Lease</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">North Block</span>
+                      </div>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container bg-success-container px-2.5 py-0.5 rounded-full">Active</span>
+                    </div>
+
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2.5 flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Unit B-12 · Inspection</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Field Check</span>
+                      </div>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Scheduled</span>
+                    </div>
+
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2.5 flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Property Ledger</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Local Record</span>
+                      </div>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline">Synced</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Modules -->
+      <section id="modules" class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20 flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Planned Modules</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Structured property operations in the field.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">apartment</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Unit &amp; Portfolio Registry</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Organized property, building, and unit records accessible on Android devices during on-site visits.
+              </p>
+            </article>
+
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">description</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Lease &amp; Tenant Administration</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Track lease terms, occupancy states, and payment schedules with local persistence even when offline.
+              </p>
+            </article>
+
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">fact_check</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Inspection &amp; Maintenance Logs</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Capture unit checks and maintenance records directly in the field and synchronize when back online.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Status & Profile -->
+      <section class="bg-cool-grey">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Development Status</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Active Roadmap
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Vibes Real Estate ERP is currently in development alongside Vibes ERP. Contact our team to request roadmap updates or discuss property workflow requirements.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Status</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container bg-light-secondary-container px-2.5 py-0.5 rounded-full">In Development</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Target Platform</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Offline Android</span>
+            </div>
+            <div class="flex items-center justify-between py-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Developer</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Vibe Labs AI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-navy text-on-navy border-t border-navy-border">
+      <div class="max-w-7xl mx-auto px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <a href="./index.html" class="inline-flex items-center gap-3 self-start rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+            <img src="./images/vibe-labs-ai-mark-light.png" alt="" aria-hidden="true" width="209" height="151" class="h-8 w-auto object-contain shrink-0">
+            <div class="flex flex-col items-start">
+              <img src="./images/vibe-labs-ai-wordmark-light.png" alt="Vibe Labs AI" width="547" height="77" class="h-4 w-auto object-contain">
+              <span class="font-mono text-[8.5px] sm:text-[9.5px] tracking-[0.12em] uppercase text-on-navy-muted leading-none mt-1 whitespace-nowrap">FROM INTENT TO PRODUCTION • SOFTLY POWERFUL</span>
+            </div>
+          </a>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-navy-muted max-w-sm">
+            From intent to production. Softly powerful.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Products</span>
+          <ul class="flex flex-col gap-2">
+            <li><a href="./kalcnote-ai-pro.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">KalcNote: AI Pro</span></a></li>
+            <li><a href="./vibes-erp.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Vibes ERP</span></a></li>
+            <li><a href="#overview" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Vibes Real Estate ERP</span></a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Company</span>
+          <ul class="flex flex-col gap-2">
+            <li><a href="./services.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Services</span></a></li>
+            <li><a href="./about.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">About</span></a></li>
+            <li><a href="./contact.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Contact</span></a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Direct</span>
+          <a href="mailto:contact@vibelabs.ai" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">contact@vibelabs.ai</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-navy-border">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-navy-muted">© 2026 Vibe Labs AI. All rights reserved.</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">AI-Native Software Engineering &amp; Products</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script type="module" src="./src/main.js"></script>
+
+
+</body></html>

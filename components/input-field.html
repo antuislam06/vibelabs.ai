@@ -1,0 +1,32 @@
+<!-- VARIANT: Text -->
+<div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full max-w-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Full name</span>
+        <input
+          type="text"
+          placeholder="Your name"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Include your organization if enquiring on behalf of a team.</span>
+      </label>
+    </div>
+
+<!-- VARIANT: With Icon -->
+<div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full max-w-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Work email</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-outline text-title-lg pointer-events-none">mail</span>
+          <input
+            type="email"
+            placeholder="name@company.com"
+            inputmode="email"
+            class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"
+          >
+        </div>
+        <span id="input-field-icon-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">We respond directly to technical and product enquiries.</span>
+      </label>
+    </div>

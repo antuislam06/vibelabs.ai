@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalcNote: AI Pro — Vibe Labs AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fa2b227f4b53c68d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'navy-elevated': '#132238',
+        'navy-border': '#1E293B',
+        'on-navy': '#F8FAFC',
+        'on-navy-muted': '#94A3B8',
+        'cyan-accent': '#06B6D4',
+        'violet-accent': '#7C3AED',
+        'cool-grey': '#F1F5F9',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#565E74',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAE2FD',
+        'light-on-secondary-container': '#5C647A',
+        'light-tertiary': '#004B59',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006577',
+        'light-on-tertiary-container': '#75E3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0A1628',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B7C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#BEC6E0',
+        'dark-on-secondary': '#283044',
+        'dark-secondary-container': '#3F465C',
+        'dark-on-secondary-container': '#ADB4CE',
+        'dark-tertiary': '#4CD7F6',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#006577',
+        'dark-on-tertiary-container': '#75E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A1628',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0A1628',
+        'dark-surface-dim': '#0A1628',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#060D1A',
+        'dark-surface-container-low': '#0F172A',
+        'dark-surface-container': '#132238',
+        'dark-surface-container-high': '#1E293B',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .tech-grid-bg {
+      background-image: linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .subtle-accent-bar {
+      background: linear-gradient(90deg, #06B6D4 0%, #1D4ED8 55%, #7C3AED 100%);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-navy border-b border-navy-border">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent rounded">
+          <div class="w-8 h-8 rounded bg-light-primary-container border border-cyan-accent/40 flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-navy text-title-lg" aria-hidden="true">terminal</span>
+          </div>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-navy tracking-tight">Vibe Labs AI</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="#overview" aria-current="page" class="font-label text-label-lg text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="../software-engineering-services/SoftwareEngineeringServices.html" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="../contact-project-enquiry/ContactProjectEnquiry.html" class="font-label text-label-lg text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../contact-project-enquiry/ContactProjectEnquiry.html" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary-container text-on-navy font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+            <span data-design-text-token="label-lg">Start a Project</span>
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-navy-elevated text-on-navy border border-navy-border hover:border-cyan-accent/50 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-navy-elevated border-t border-navy-border px-6 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="#overview" class="py-2 font-label text-label-lg text-on-navy">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="../software-engineering-services/SoftwareEngineeringServices.html" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="../contact-project-enquiry/ContactProjectEnquiry.html" class="py-2 font-label text-label-lg text-on-navy-muted hover:text-on-navy">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Product Hero -->
+      <section id="overview" class="bg-navy text-on-navy tech-grid-bg border-b border-navy-border">
+        <div class="max-w-7xl mx-auto px-6 py-14 md:py-20 flex flex-col gap-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products" class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-sm">ALL PRODUCTS</span>
+            </a>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">/</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent">KALCNOTE: AI PRO</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Released · Android</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">PRODUCTIVITY APPLICATION</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-navy text-balance">KalcNote: AI Pro</h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-navy-muted text-pretty max-w-xl">
+                A released Android productivity app that brings structured note-taking, inline calculation, and AI-assisted organization together in a single, distraction-free workspace.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="../contact-project-enquiry/ContactProjectEnquiry.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary-container text-on-navy font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+                  <span data-design-text-token="label-lg">Product Enquiry</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#specifications" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-navy-elevated text-on-navy border border-navy-border font-label text-label-lg hover:border-cyan-accent/60 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+                  <span data-design-text-token="label-lg">View Specifications</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Detailed Android Mockup -->
+            <div class="lg:col-span-6">
+              <div class="rounded-lg bg-navy-elevated border border-navy-border p-5 md:p-6 shadow-xl flex flex-col gap-4">
+                <div class="h-1 w-full rounded-full subtle-accent-bar"></div>
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-navy-border pb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy">ANDROID WORKSPACE PREVIEW</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent">INLINE CALC + AI</span>
+                </div>
+
+                <div class="rounded-md bg-light-surface text-light-on-surface border border-navy-border p-4 md:p-5 flex flex-col gap-4">
+                  <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">calculate</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Office Hardware Estimate</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-secondary-container px-2.5 py-0.5 rounded-full">Draft</span>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-3 flex items-center justify-between">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Workstations × 6</span>
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-light-primary">7,200.00</span>
+                    </div>
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-3 flex items-center justify-between">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Network switch &amp; cabling</span>
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-light-primary">940.00</span>
+                    </div>
+                    <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-3 flex items-center justify-between">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Annual support plan</span>
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-light-primary">650.00</span>
+                    </div>
+                  </div>
+
+                  <div class="rounded bg-light-secondary-container p-3.5 flex items-center justify-between">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Computed Subtotal</span>
+                    <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums text-light-primary">8,790.00</span>
+                  </div>
+
+                  <div class="rounded bg-light-surface-container border border-light-outline-variant p-3 flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-violet-accent text-title-lg shrink-0" aria-hidden="true">auto_awesome</span>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                      AI Assistant: Structured into 3 line items with live running total ready for export.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Capabilities -->
+      <section class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20 flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Core Capabilities</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Built for notes that carry numbers.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">functions</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Inline Calculation &amp; Notes</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Write prose, budgets, estimates, and quantities in the same document without switching between a notepad and a separate calculator.
+              </p>
+            </article>
+
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">auto_awesome</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">AI-Assisted Organization</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Turn rough field notes into clean, structured summaries and organized line items while keeping full control over every edit.
+              </p>
+            </article>
+
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">bolt</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Fast Local Persistence</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Engineered for Android with responsive local storage so notes open immediately and remain accessible on the move.
+              </p>
+            </article>
+
+            <article class="h-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">share</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Clean Output Formatting</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Keep figures aligned and readable when sharing estimates, project notes, or daily calculations with teammates.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications & Portfolio Context -->
+      <section id="specifications" class="bg-cool-grey">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Product Details</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Release Profile
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              KalcNote: AI Pro is Vibe Labs AI’s released Android productivity application, developed and maintained in-house.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Release Status</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container bg-success-container px-2.5 py-0.5 rounded-full">Released</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Platform</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Android</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Category</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Productivity &amp; Calculation</span>
+            </div>
+            <div class="flex items-center justify-between py-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Publisher</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Vibe Labs AI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-navy text-on-navy border-t border-navy-border">
+      <div class="max-w-7xl mx-auto px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-7 h-7 rounded bg-light-primary-container border border-cyan-accent/40 flex items-center justify-center">
+              <span class="material-symbols-outlined text-on-navy text-title-md" aria-hidden="true">terminal</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-navy">Vibe Labs AI</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-navy-muted max-w-sm">
+            Thoughtful software. Built for real work.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Products</span>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#overview" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">KalcNote: AI Pro</span></a></li>
+            <li><a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Vibes ERP</span></a></li>
+            <li><a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#products" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Vibes Real Estate ERP</span></a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Company</span>
+          <ul class="flex flex-col gap-2">
+            <li><a href="../software-engineering-services/SoftwareEngineeringServices.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Services</span></a></li>
+            <li><a href="../vibe-labs-ai-homepage/VibeLabsAIHomepage.html#about" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">About</span></a></li>
+            <li><a href="../contact-project-enquiry/ContactProjectEnquiry.html" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change"><span data-design-text-token="body-sm">Contact</span></a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan-accent uppercase">Direct</span>
+          <a href="mailto:contact@vibelabs.ai" class="font-body text-body-sm text-on-navy-muted hover:text-on-navy transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">contact@vibelabs.ai</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-navy-border">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-navy-muted">© 2026 Vibe Labs AI. All rights reserved.</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-muted">AI-Native Software Engineering &amp; Products</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !isHidden);
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
